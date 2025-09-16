@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <h1>Calculator App</h1>
+    <div id="container">
+      <div id="displayContainer"></div>
+      <section id="buttonsContainer">
+        <div class="button">7</div>
+        <div class="button">8</div>
+        <div class="button">9</div>
+        <div class="button special" onclick="removeOne()">
+          <i class="fa-solid fa-delete-left" style="color: #ffffff"></i>
+        </div>
+        <div class="button special" onclick="allClear()">CE</div>
+        <div class="button">4</div>
+        <div class="button">5</div>
+        <div class="button">6</div>
+        <div class="button">×</div>
+        <div class="button">÷</div>
+        <div class="button">1</div>
+        <div class="button">2</div>
+        <div class="button">3</div>
+        <div class="button">+</div>
+        <div class="button">-</div>
+        <div class="button">0</div>
+        <div class="button">.</div>
+        <div class="button special" onclick="getAns()">Ans</div>
+        <div class="button special span" onclick="execute()">=</div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
