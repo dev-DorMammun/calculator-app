@@ -51,7 +51,8 @@ function allClear() {
 }
 
 function getAns() {
-  display(localStorage.getItem("result"));
+  string = string + localStorage.getItem("result");
+  display(string);
 }
 
 function removeOne() {
